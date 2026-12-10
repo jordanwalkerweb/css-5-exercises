@@ -1,0 +1,16 @@
+.odd {
+    background-color: #ff00ff;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#two {
+    color: #0000ff;
+    font-size: 36px;
+}
+#four {
+    background-color: #00ff00;
+    font-weight: bold;
+}
+.diff-font {
+    font-size: 24px;
+}
